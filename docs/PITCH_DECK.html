@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RoadShield AI — Pitch Deck (IIT Madras CoERS 2027)</title>
+  <style>
+    :root { --bg:#0B0C0E; --card:#141619; --border:#262A31; --yellow:#FACC15; --text:#F4F4F5; --muted:#A1A1AA; --green:#6EE7B7; --red:#FCA5A5; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: Inter, system-ui, -apple-system, sans-serif; background:var(--bg); color:var(--text); }
+    .deck { height:100vh; width:100vw; overflow:hidden; position:relative; }
+    .slide { display:none; height:100%; padding:52px 72px; flex-direction:column; justify-content:space-between; }
+    .slide.active { display:flex; }
+    .tag { font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--yellow); font-weight:700; }
+    h1 { font-size:48px; line-height:1.1; margin:12px 0; }
+    h2 { font-size:34px; margin:8px 0 18px; }
+    h3 { font-size:18px; color:var(--yellow); margin:0 0 8px; }
+    p, li { font-size:18px; line-height:1.5; color:#D4D4D8; }
+    ul { margin:0; padding-left:22px; }
+    li { margin-bottom:8px; }
+    .grid-2 { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+    .grid-3 { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:22px; }
+    .placeholder { border:1px dashed #3F3F46; border-radius:12px; padding:24px; text-align:center; color:var(--muted); font-size:15px; }
+    .footer { display:flex; justify-content:space-between; align-items:center; border-top:1px solid var(--border); padding-top:14px; font-size:13px; color:var(--muted); }
+    .nav button { background:var(--card); color:var(--text); border:1px solid var(--border); border-radius:8px; padding:8px 14px; cursor:pointer; font-weight:600; margin-left:8px; }
+    .nav button:hover { border-color:var(--yellow); color:var(--yellow); }
+    .pill { display:inline-block; font-size:12px; font-weight:700; padding:3px 10px; border-radius:999px; border:1px solid var(--border); margin-right:6px; }
+    .ok { color:var(--green); border-color:#1E4E3D; }
+    .warn { color:var(--yellow); border-color:#524315; }
+    @media print {
+      .deck { height:auto; overflow:visible; }
+      .slide { display:flex !important; page-break-after:always; height:95vh; }
+      .nav { display:none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="deck">
+    <!-- Slide 1 -->
+    <section class="slide active">
+      <div>
+        <div class="tag">IIT Madras CoERS Road Safety Hackathon 2027</div>
+        <h1 style="font-size:64px; margin-top:40px;">RoadShield <span style="color:var(--yellow)">AI</span></h1>
+        <p style="font-size:26px; color:var(--yellow); font-weight:600;">Every Road. Every Turn. Every Life Matters.</p>
+        <p style="font-size:20px; margin-top:18px;">Intelligent Road Safety Engineering, Live Navigation &amp; Cooperative Guardian Network Platform</p>
+        <p style="margin-top:32px; color:var(--muted);">Navigate Smart. Drive Safe. — Your intelligent road safety companion.</p>
+        <div class="placeholder" style="max-width:520px; margin-top:32px;">[Team Name · Member Names · Institution]</div>
+      </div>
+      <div class="footer"><span>RoadShield AI · Prototype Presentation</span><span class="slide-num"></span></div>
+    </section>
+
+    <!-- Slide 2 -->
+    <section class="slide">
+      <div>
+        <div class="tag">02 · The Problem</div>
+        <h2>Two Disconnected Safety Gaps</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>For Drivers on the Road</h3>
+            <ul>
+              <li>Limited advance awareness of another vehicle's planned turn across unsignalized junctions.</li>
+              <li>Sudden braking ahead, sharp bends, hairpins, and steep gradients surprise unfamiliar drivers.</li>
+              <li>Generic map alerts rarely distinguish verified hazards from historical or unverified reports.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>For Road Safety Engineers</h3>
+            <ul>
+              <li>Scattered evidence across field visits, historical records, and imagery.</li>
+              <li>Missing crash data is often mistakenly treated as zero risk.</li>
+              <li>Unverified intervention rates and poor traceability between field audits and driver warnings.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer"><span>RoadShield AI · Advisory awareness only</span><span class="slide-num"></span></div>
+    </section>
+
+    <!-- Slide 3 -->
+    <section class="slide">
+      <div>
+        <div class="tag">03 · Proposed Solution</div>
+        <h2>One Platform, Three Role-Separated Environments</h2>
+        <div class="grid-3">
+          <div class="card"><h3>Driver App</h3><p>Live GPS, route guidance, road-ahead warnings, Google Traffic layer, AI safety assistant, and opt-in Guardian Network alerts.</p></div>
+          <div class="card"><h3>Engineering Platform</h3><p>Hidden Risk Screener, separate Risk Score &amp; Evidence Confidence, append-only field verification, IRC catalogue, BOQ, budgets &amp; approvals.</p></div>
+          <div class="card"><h3>Super Admin Console</h3><p>User &amp; role governance, system diagnostics, and audit logs — protected by strict backend RBAC and hidden from normal drivers.</p></div>
+        </div>
+      </div>
+      <div class="footer"><span>Role Separation: DRIVER · ENGINEER · SUPER_ADMIN</span><span class="slide-num"></span></div>
+    </section>
+
+    <!-- Slide 4 -->
+    <section class="slide">
+      <div>
+        <div class="tag">04 · Driver Application</div>
+        <h2>Honest Road-Ahead Awareness</h2>
+        <div class="grid-2">
+          <ul>
+            <li>Works with <strong>no destination</strong> (foreground GPS) or <strong>destination navigation</strong> (route-filtered &amp; recalculated).</li>
+            <li>Single engine (<code>road-ahead-engine.ts</code>): sharp turns, hairpins, consecutive curves (with direction sequence), elevation grades, POIs &amp; verified hazards.</li>
+            <li>Four strict tiers: <span class="pill ok">VERIFIED</span><span class="pill warn">MAP-DERIVED</span><span class="pill">HISTORICAL</span><span class="pill">UNVERIFIED</span></li>
+            <li>Auto-cancels passed hazards; never invents blind curves, school-zone speed limits, or crash counts.</li>
+          </ul>
+          <div class="placeholder" style="display:flex; align-items:center; justify-content:center; min-height:240px;">[Insert real screenshot: Driver Home &amp; Navigation Map]</div>
+        </div>
+      </div>
+      <div class="footer"><span>LIVE MODE and DEMO MODE strictly isolated</span><span class="slide-num"></span></div>
+    </section>
+
+    <!-- Slide 5 -->
+    <section class="slide">
+      <div>
+        <div class="tag">05 · Guardian Network</div>
+        <h2>Path-Intersection Cooperative Conflict Engine</h2>
+        <div class="grid-2">
+          <ul>
+            <li>Opt-in, anonymous rotating vehicle IDs — <strong>zero peer exact coordinates or PII broadcast</strong>.</li>
+            <li>2D projected path intersections &amp; ETAs (not proximity-only): straight-vs-right-turn 2-way alerts, left-turn, head-on, merge, sudden braking &amp; 3/4+ vehicle conflicts.</li>
+            <li>Detects route deviation (<code>DEVIATING</code>), suppresses side claims on poor GPS (<code>&gt;35 m</code>), expires stale peers (<code>&gt;12 s</code>), cancels diverging passes.</li>
+            <li>Separate <strong>Participant Traffic Density</strong> card (distinct from Google Traffic).</li>
+          </ul>
+          <div class="placeholder" style="display:flex; align-items:center; justify-content:center; min-height:240px;">[Insert real screenshot: Guardian Network DEMO Conflict View]</div>
+        </div>
+      </div>
+      <div class="footer"><span>Server-enforced 10 s TTS cooldown · Advisory only</span><span class="slide-num"></span></div>
+    </section>
+
+    <!-- Slide 6 -->
+    <section class="slide">
+      <div>
+        <div class="tag">06 · Engineering Platform</div>
+        <h2>Evidence-Based Road Safety Engineering</h2>
+        <div class="grid-2">
+          <ul>
+            <li><strong>Risk Score</strong> and <strong>Evidence Confidence</strong> remain strictly separate metrics.</li>
+            <li>Missing crash history is <em>never</em> treated as zero risk — triggers the <strong>Hidden Risk</strong> screener flag.</li>
+            <li>Append-only field verification records location, severity, source, date, verifier, photo, and conflicts.</li>
+            <li>IRC catalogue (edition verification flagged), BOQ builder, budget prioritisation, CSV export, and approval separation of duties.</li>
+          </ul>
+          <div class="placeholder" style="display:flex; align-items:center; justify-content:center; min-height:240px;">[Insert real screenshot: Engineering Risk Screener &amp; BOQ]</div>
+        </div>
+      </div>
+      <div class="footer"><span>Engineering logic separated from Driver App</span><span class="slide-num"></span></div>
+    </section>
+
+    <!-- Slide 7 -->
+    <section class="slide">
+      <div>
+        <div class="tag">07 · Technology &amp; Architecture</div>
+        <h2>Production-Minded Full-Stack Design</h2>
+        <div class="grid-3">
+          <div class="card"><h3>Frontend</h3><p>React 19, TypeScript, Vite, Tailwind CSS v4, <code>@vis.gl/react-google-maps</code>, Recharts.</p></div>
+          <div class="card"><h3>Backend &amp; Real-Time</h3><p>Node.js, Express, WebSocket (<code>ws</code>), Drizzle ORM, Gemini API proxy (<code>@google/genai</code>).</p></div>
+          <div class="card"><h3>Data &amp; Security</h3><p>Cloud SQL PostgreSQL (<code>asia-south1</code>), 56-char persistent <code>AUTH_SESSION_SECRET</code>, HMAC-SHA256 DB sessions, <code>scrypt</code> passwords, atomic <code>vetrivel</code> claim, RBAC, <code>bun audit</code> clean.</p></div>
+        </div>
+      </div>
+      <div class="footer"><span>Maps JS · Places New · Routes · Elevation · Geocoding · Street View</span><span class="slide-num"></span></div>
+    </section>
+
+    <!-- Slide 8 -->
+    <section class="slide">
+      <div>
+        <div class="tag">08 · Innovation &amp; Differentiation</div>
+        <h2>Honest Engineering Meets Cooperative Awareness</h2>
+        <div class="grid-2">
+          <div class="card"><h3>What Makes It Different</h3><ul><li>Connects cooperative vehicle path-conflict detection with route-ahead geometry &amp; verified engineering records.</li><li>Symmetric two-way junction alerts using actual planned manoeuvres validated against heading movement.</li></ul></div>
+          <div class="card"><h3>Built Without Fake Claims</h3><ul><li>No fabricated blind curves, crash rates, or live municipal feeds.</li><li>No camera-based vehicle-class claims or collision-prevention guarantees.</li><li>No raw GPS tracks stored in PostgreSQL.</li></ul></div>
+        </div>
+      </div>
+      <div class="footer"><span>Privacy-first · Advisory by design</span><span class="slide-num"></span></div>
+    </section>
+
+    <!-- Slide 9 -->
+    <section class="slide">
+      <div>
+        <div class="tag">09 · Validation &amp; Limitations</div>
+        <h2>Verified Software vs. Upcoming Field Trials</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Completed &amp; Verified</h3>
+            <ul>
+              <li><span class="pill ok">PASS</span> <strong>23/23</strong> automated tests (Guardian 13/13, Road-Ahead 8/8 suites, Risk Engine 2/2).</li>
+              <li><span class="pill ok">PASS</span> <strong>10/10</strong> live-server auth/RBAC/WS security checks.</li>
+              <li><span class="pill ok">PASS</span> <code>vite build</code>, <code>tsc --noEmit</code>, <code>bun audit</code> (0 advisories).</li>
+              <li><span class="pill ok">PASS</span> <code>AUTH_SESSION_SECRET</code> (56 chars) persistent.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Not Yet Completed</h3>
+            <ul>
+              <li><span class="pill warn">NOT TESTED</span> Closed-course 2-, 3-, and 4-phone LIVE GPS tests.</li>
+              <li><span class="pill warn">MANUAL</span> GCP Maps referrer restrictions &amp; Cloud SQL backup check.</li>
+              <li><span class="pill warn">LIMIT</span> Single-instance in-memory WS state (<code>max-instances=1</code>).</li>
+              <li><span class="pill warn">LIMIT</span> Browser background GPS throttling.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer"><span>Automated tests never substitute for physical road tests</span><span class="slide-num"></span></div>
+    </section>
+
+    <!-- Slide 10 -->
+    <section class="slide">
+      <div>
+        <div class="tag">10 · Pilot Plan &amp; Future Roadmap</div>
+        <h2>Safe Path from Prototype to Corridor Pilot</h2>
+        <div class="grid-2">
+          <div class="card"><h3>Immediate Pilot Steps</h3><ul><li>Claim <code>vetrivel</code> admin &amp; restrict Maps key referrers.</li><li>Run 33-scenario controlled closed-course test plan (<code>docs/PHYSICAL_DEVICE_TEST_PLAN.md</code>).</li><li>Single-corridor opt-in campus trial with engineer review.</li></ul></div>
+          <div class="card"><h3>Planned Future Scope</h3><ul><li>Redis shared state for multi-instance WS scaling.</li><li>Native mobile SDK for continuous background GPS.</li><li>Validated municipal roadworks, crash records &amp; V2X bridges.</li></ul></div>
+        </div>
+        <p style="font-size:28px; color:var(--yellow); font-weight:700; margin-top:34px; text-align:center;">Every Road. Every Turn. Every Life Matters.</p>
+      </div>
+      <div class="footer"><span>Thank You · RoadShield AI</span><span class="slide-num"></span></div>
+    </section>
+
+    <div class="nav" style="position:fixed; right:28px; bottom:18px; z-index:10;">
+      <button type="button" id="prevBtn">← Prev</button>
+      <button type="button" id="nextBtn">Next →</button>
+    </div>
+  </div>
+  <script>
+    const slides = Array.from(document.querySelectorAll('.slide'));
+    let idx = 0;
+    function render() {
+      slides.forEach((s, i) => {
+        s.classList.toggle('active', i === idx);
+        const n = s.querySelector('.slide-num');
+        if (n) n.textContent = `${i + 1} / ${slides.length}`;
+      });
+    }
+    document.getElementById('prevBtn').onclick = () => { idx = Math.max(0, idx - 1); render(); };
+    document.getElementById('nextBtn').onclick = () => { idx = Math.min(slides.length - 1, idx + 1); render(); };
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === ' ') { idx = Math.min(slides.length - 1, idx + 1); render(); }
+      if (e.key === 'ArrowLeft') { idx = Math.max(0, idx - 1); render(); }
+    });
+    render();
+  </script>
+</body>
+</html>

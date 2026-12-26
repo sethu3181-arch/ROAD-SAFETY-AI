@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Driver App Palette - Dark Charcoal & Safety Yellow */
+  --color-driver-bg: #0B0C0E;
+  --color-driver-surface: #141619;
+  --color-driver-surface-raised: #1C1F24;
+  --color-driver-border: #262A31;
+  --color-safety-yellow: #FACC15;
+  --color-safety-yellow-hover: #EAB308;
+
+  /* Engineering Platform Palette - Matte Black & Electric Yellow */
+  --color-eng-bg: #070708;
+  --color-eng-surface: #101113;
+  --color-eng-surface-raised: #17191C;
+  --color-eng-border: #24262B;
+  --color-electric-yellow: #FFE600;
+  --color-muted-red: #D94848;
+  --color-muted-amber: #D99B26;
+  --color-muted-green: #2E9E6B;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    font-family: var(--font-sans);
+    background-color: #0B0C0E;
+    color: #F4F4F5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek scrollbar for dark control room panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #2C3038;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3F4552;
+}
+
+/* Ensure Google Maps container & web components stay legible */
+gmp-place-autocomplete {
+  width: 100%;
+  color-scheme: dark;
+}

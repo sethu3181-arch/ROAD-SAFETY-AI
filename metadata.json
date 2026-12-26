@@ -1,0 +1,6 @@
+{
+  "name": "RoadShield AI",
+  "description": "Intelligent Road Safety Engineering, Live Navigation & Guardian Network Platform.",
+  "requestFramePermissions": ["geolocation", "camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
